@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Aditya Ravipudi | Data & Business Analyst</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #0f172a;
+      border-bottom: 1px solid #334155;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 80px 8%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    #home {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero {
+      max-width: 800px;
+    }
+
+    .hero p:first-child {
+      color: #38bdf8;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 72px);
+      margin: 10px 0;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 30px;
+      color: #94a3b8;
+      margin-bottom: 20px;
+    }
+
+    .hero-description {
+      max-width: 700px;
+      color: #cbd5e1;
+      font-size: 18px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      margin-right: 12px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    .button:hover {
+      opacity: 0.85;
+    }
+
+    .section-title {
+      font-size: 36px;
+      color: white;
+      margin-bottom: 35px;
+    }
+
+    .about-text {
+      max-width: 850px;
+      color: #cbd5e1;
+      font-size: 17px;
+    }
+
+    .location {
+      margin-top: 20px;
+      color: #38bdf8;
+      font-weight: bold;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #1e293b;
+      border: 1px solid #334155;
+      padding: 10px 16px;
+      border-radius: 20px;
+      color: #e2e8f0;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 25px;
+      transition: transform 0.2s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card h3 {
+      color: white;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .project-card p {
+      color: #cbd5e1;
+      margin-bottom: 20px;
+    }
+
+    .project-link {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact-box {
+      max-width: 700px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 30px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 14px;
+      border-radius: 7px;
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: white;
+      font-size: 15px;
+    }
+
+    textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    button {
+      padding: 13px;
+      border: none;
+      border-radius: 7px;
+      background: #38bdf8;
+      color: #0f172a;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #334155;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin-left: 10px;
+        margin-right: 10px;
+      }
+
+      section {
+        padding: 60px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">AR</div>
+
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section id="home">
+    <div class="hero">
+      <p>HELLO, I'M</p>
+
+      <h1>Aditya Ravipudi</h1>
+
+      <h2>Data & Business Analyst</h2>
+
+      <p class="hero-description">
+        I use data, business analysis, visualization, and project management
+        to turn business problems into practical, measurable solutions.
+      </p>
+
+      <div class="buttons">
+        <a class="button" href="#projects">View My Projects</a>
+        <a class="button secondary"
+           href="https://github.com/Aravipudi"
+           target="_blank">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-text">
+      <p>
+        I am a data and business analytics professional interested in solving
+        real-world business problems through data analysis, visualization,
+        technology, and structured problem solving.
+      </p>
+
+      <p class="location">
+        📍 Location: [Add your city, state]
+      </p>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+      <span class="skill">SQL</span>
+      <span class="skill">Power BI</span>
+      <span class="skill">Tableau</span>
+      <span class="skill">Microsoft Excel</span>
+      <span class="skill">Data Analysis</span>
+      <span class="skill">Data Visualization</span>
+      <span class="skill">Business Analysis</span>
+      <span class="skill">Project Management</span>
+      <span class="skill">Requirements Analysis</span>
+      <span class="skill">Risk Management</span>
+      <span class="skill">GitHub</span>
+    </div>
+  </section>
+
+
+  <section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="projects">
+
+      <div class="project-card">
+        <h3>Retail Store Inventory Forecast</h3>
+
+        <p>
+          A data analytics project focused on analyzing retail inventory
+          patterns and forecasting future inventory requirements to support
+          better business decisions.
+        </p>
+
+        <a class="project-link"
+           href="https://github.com/Aravipudi"
+           target="_blank">
+          View on GitHub →
+        </a>
+      </div>
+
+
+      <div class="project-card">
+        <h3>Smart Retail Pricing & Inventory</h3>
+
+        <p>
+          An interactive Power BI dashboard focused on retail pricing,
+          inventory optimization, and business performance insights.
+        </p>
+
+        <a class="project-link"
+           href="https://github.com/Aravipudi/Smart-Retail-Pricing-Inventory"
+           target="_blank">
+          View Project →
+        </a>
+      </div>
+
+
+      <div class="project-card">
+        <h3>Bank Software Upgrade Project</h3>
+
+        <p>
+          A project management plan for upgrading a bank's core software
+          platform while minimizing operational disruption and maintaining
+          service availability.
+        </p>
+
+        <a class="project-link"
+           href="https://github.com/Aravipudi/Bank-Software-Upgrade-Project"
+           target="_blank">
+          View Project →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-box">
+
+      <form action="https://formsubmit.co/YOUR_EMAIL@example.com"
+            method="POST">
+
+        <input
+          type="text"
+          name="name"
+          placeholder="Your Name"
+          required
+        >
+
+        <input
+          type="email"
+          name="email"
+          placeholder="Your Email"
+          required
+        >
+
+        <textarea
+          name="message"
+          placeholder="Your Message"
+          required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+
+    </div>
+  </section>
+
+
+  <footer>
+    <p>© 2026 Aditya Ravipudi. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
